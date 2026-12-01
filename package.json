@@ -1,0 +1,21 @@
+{
+  "name": "code-montage-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "remotion bundle",
+    "remotion": "remotion",
+    "render": "remotion render src/index.ts MainMontage out/video.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.200",
+    "@remotion/google-fonts": "4.0.200",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.200"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
